@@ -31,8 +31,14 @@ Welcome to the The-Apriori-Mall !
 
       Minimum Lift Value = Minimum Confidence / Minimum Support 
 
-Q. Why I needed to create a list array of value additionally named as "asso.join[]"?
+### Q. Why I needed required a list array of value additionally named as "asso.join[]"?
 
-It is because the list of array of "results" was not feasible to be used for forming an another list of the different values of the Support,Confidence,Lift vectors from the data given
+It is because the list of array of "results" was not feasible to be used for forming another list containing the different values of the Support, Confidence, Lift vectors from the data given.
+
+
+### Q. How to choose for the value of Support, Confidence, Lift variable in defining the Association Model?
+
+It will completely depend upon your customization practice, requirements from the model, size of the data as for every other value of support, confidence, lift we will get different sizes of Association matrix of the different items within the list, and we must visualize the same and should take decision accordingly then.
+
 
 
